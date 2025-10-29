@@ -42,7 +42,8 @@ A basic Mastra project demonstrating a simple LLM call.
 ```
 masBasic/
 ├── src/
-│   └── index.ts               # Main agent and demo LLM call
+│   └── mastra/
+│       └── index.ts           # Main agent and demo LLM call
 ├── .env                       # Environment variables (not in git)
 ├── .gitignore                 # Git ignore file
 ├── .npmrc                     # NPM configuration
@@ -58,11 +59,11 @@ The agent is configured with:
 - **Instructions**: Helpful AI assistant
 - **Tools**: None (basic setup)
 
-You can modify the agent configuration in `src/index.ts`.
+You can modify the agent configuration in `src/mastra/index.ts`.
 
 ## Usage
 
-The demo function in `src/index.ts` shows how to:
+The demo function in `src/mastra/index.ts` shows how to:
 1. Create a simple Mastra agent
 2. Make a generate call to the LLM
 3. Display the response
