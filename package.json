@@ -1,0 +1,28 @@
+{
+  "name": "masbasic",
+  "version": "1.0.0",
+  "description": "Basic Mastra project with simple LLM call",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "tsx --env-file=.env src/index.ts",
+    "build": "tsc -p tsconfig.json",
+    "start": "node dist/index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "devDependencies": {
+    "@types/node": "^24.9.2",
+    "mastra": "^0.17.0",
+    "tsx": "^4.19.2",
+    "typescript": "^5.9.3"
+  },
+  "dependencies": {
+    "@ai-sdk/openai": "^2.0.56",
+    "@mastra/core": "^0.21.1",
+    "ai": "^4.2.15",
+    "zod": "^3.23.8"
+  }
+}
